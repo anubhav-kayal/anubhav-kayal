@@ -1,139 +1,93 @@
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1F3A,50:1E40AF,100:06B6D4&height=260&section=header&text=Anubhav%20Kayal&fontSize=72&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Backend%20%E2%80%A2%20DevOps%20%E2%80%A2%20Applied%20AI&descSize=20&descAlignY=62" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:6DA55F&height=220&section=header&text=Anubhav%20Kayal&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%7C%20AI&descAlignY=58&descSize=20" width="100%"/>
+<p align="center">
+  <a href="https://kayal-s-portfolio.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=I+build+backend+services+%2B+the+pipelines+that+ship+them;Head+of+Software+Systems+%40+Mintzy+AI;Open+to+backend+%2F+DevOps+internships+%26+SDE+roles" alt="Typing intro"/>
+  </a>
+</p>
 
-<a href="https://linkedin.com/in/anubhav-kayal">
-  <img src="https://img.shields.io/badge/LinkedIn-808080?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:kayalanubhav14@gmail.com">
-  <img src="https://img.shields.io/badge/Email-808080?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://medium.com/@kayalanubhav14">
-  <img src="https://img.shields.io/badge/Medium-808080?style=for-the-badge&logo=medium&logoColor=white" />
-</a>
-<a href="https://instagram.com/soy_experiencia_">
-  <img src="https://img.shields.io/badge/Instagram-808080?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-<a href="https://discord.gg/anubhavkayal_16852">
-  <img src="https://img.shields.io/badge/Discord-808080?style=for-the-badge&logo=discord&logoColor=white" />
-</a>
+<p align="center">
+  <a href="https://kayal-s-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0B1F3A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/anubhav-kayal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://medium.com/@kayalanubhav14"><img src="https://img.shields.io/badge/Medium-111111?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="mailto:kayalanubhav14@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=anubhav-kayal&label=profile%20views&color=06B6D4&style=flat-square" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/status-open%20to%20work-22C55E?style=flat-square" alt="Open to work"/>
+</p>
 
-</div>
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
+## ⚡ About me
 
-<br/>
-
-<img align="right" width="380" src="https://raw.githubusercontent.com/ChinmayRT/animated-gifs/master/dev.gif" alt="coding gif"/>
-
-### 🚀 About Me
-
-```yaml
-roles:
-  - Full Stack Developer Intern @ Mintzy AI
-  - Research Intern @ IIT (BHU) — NLP Project
-building:
-  - Multiple full-stack web applications (MERN / Next.js)
-  - Browser extensions for real-world workflows
-  - Monte Carlo financial simulations
-  - NLP-driven audio redaction pipelines
-exploring:
-  - Advanced RAG architectures
-  - LLM optimization & fine-tuning
-  - Scalable backend system design
-open_to:
-  - MERN / Next.js collaborations
-  - AI tool development
-  - System design discussions
+```ts
+const anubhav = {
+  role:      "Backend & DevOps Engineer",
+  now:       ["Head of Software Systems @ Mintzy AI", "Full Stack Intern @ RePrime", "Projects Head @ IEEE-CS VIT"],
+  studying:  "B.Tech CSE @ VIT Vellore",
+  obsessed:  ["requests that time out", "messages that arrive twice", "workers that die mid-job"],
+  writes:    "medium.com/@kayalanubhav14 — about the bugs I learn the most from",
+  openTo:    ["Backend / DevOps internships", "SDE roles"],
+};
 ```
 
-<br clear="right"/>
+<!-- ═══════════════════ EXPERIENCE ═══════════════════ -->
+## 💼 Where I'm building
 
----
+| | Role | Highlights |
+|:---:|---|---|
+| 📈 | **Head of Software Systems** · [Mintzy AI](https://mintzy.in) <br/><sub>Oct 2025 – now</sub> | Wrote the trading engine + Electron trading terminal. Own the GitHub org, CI/CD and AWS. Moved the live platform to a private multi-AZ setup in Mumbai: Terraform, OIDC deploys, cross-region backups. |
+| 🛒 | **Full Stack Intern** · [RePrime](https://reprime.co.in) <br/><sub>Feb 2026 – now</sub> | Service-dispatch module over gRPC + Pub/Sub with idempotent retries. API layers for recart.store. Cut the site's landing bundle by ~98%. |
+| 🧩 | **Projects Head** · [IEEE-CS VIT](https://ieeecsvit.com) <br/><sub>Mar 2025 – now</sub> | Led the Cicada 2026 hunt site (300+ live users), enrollment portal rounds (1,500+ users), Research Agent backend. |
+| 🎙️ | **Research Intern** · IIT (BHU) Varanasi <br/><sub>May – Jul 2026</sub> | Swapped a 611 MB model for a 12 MB on-device pipeline that bleeps Indian PII from live audio. |
 
-### 🧰 Tech Stack
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**Languages**
-
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" />
-
-**Frontend**
-
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white" />
-<img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
-
-</td>
-<td valign="top" width="50%">
-
-**Backend & Databases**
-
-<img src="https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi" />
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-
-**AI, ML & NLP**
-
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" />
-<img src="https://img.shields.io/badge/NLTK-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-
-**Tools & Deployment**
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-0DB7ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white" />
-
-**Browser Extensions**
-
-<img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-<img src="https://img.shields.io/badge/Manifest%20V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-<img src="https://img.shields.io/badge/WebExtensions%20API-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white" />
-
-</td>
-</tr>
-</table>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=anubhav-kayal&theme=radical&hide_border=true&show_icons=true&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=anubhav-kayal&theme=radical&hide_border=true&layout=compact" />
-</div>
-
----
+<!-- ═══════════════════ STACK ═══════════════════ -->
+## 🛠️ Tech stack
 
 <div align="center">
 
-### 💬 Let's build something great together
-
-*Always down to talk shop about RAG pipelines, system design, or the next side project.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DA55F,100:0077B5&height=100&section=footer" width="100%"/>
+| | |
+|:---:|:---|
+| **Backend** | <img height="38" src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,prisma" /> <br/> <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" /> <img src="https://img.shields.io/badge/Pub%2FSub-4285F4?style=flat-square&logo=googlecloud&logoColor=white" /> <img src="https://img.shields.io/badge/asyncio-3776AB?style=flat-square&logo=python&logoColor=white" /> |
+| **Data** | <img height="38" src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,firebase" /> <br/> <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" /> <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" /> |
+| **DevOps & Cloud** | <img height="38" src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions,linux" /> |
+| **Applied AI** | <img src="https://img.shields.io/badge/RAG%20%2F%20GraphRAG-7C3AED?style=flat-square" /> <img src="https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white" /> <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/LLM%20APIs-191919?style=flat-square&logo=anthropic&logoColor=white" /> |
+| **Frontend & Apps** | <img height="38" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,electron" /> <br/> <img src="https://img.shields.io/badge/Chrome%20Extensions-4285F4?style=flat-square&logo=googlechrome&logoColor=white" /> |
+| **Languages** | <img height="38" src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,c" /> |
 
 </div>
+
+<!-- ═══════════════════ AWARDS ═══════════════════ -->
+## 🏆 Recognition
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🥉%203rd%20Prize-ForgeAI%20Hackathon%202026-CD7F32?style=for-the-badge" alt="ForgeAI 3rd prize"/>
+  <img src="https://img.shields.io/badge/🏆%20Track%20Prize-Gravitas%202025-EAB308?style=for-the-badge" alt="Gravitas track prize"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Organiser-ARCS%202026%20·%201000%2B%20participants-1E40AF?style=for-the-badge" alt="ARCS organiser"/>
+</p>
+
+<!-- ═══════════════════ STATS ═══════════════════ -->
+## 📊 GitHub activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=anubhav-kayal&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0B1F3A&title_color=22D3EE&icon_color=22D3EE&text_color=E2E8F0&rank_icon=github" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=anubhav-kayal&layout=compact&hide_border=true&bg_color=0B1F3A&title_color=22D3EE&text_color=E2E8F0" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=anubhav-kayal&hide_border=true&background=0B1F3A&ring=22D3EE&fire=F97316&currStreakLabel=22D3EE&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anubhav-kayal/anubhav-kayal/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/anubhav-kayal/anubhav-kayal/output/github-snake.svg" alt="Contribution snake" />
+  </picture>
+</p>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<p align="center">
+  <i>Hiring for backend or DevOps, or want to talk queues, retries and deploy pipelines?</i><br/>
+  <a href="mailto:kayalanubhav14@gmail.com"><b>Let's talk →</b></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E40AF,100:0B1F3A&height=120&section=footer" width="100%"/>
